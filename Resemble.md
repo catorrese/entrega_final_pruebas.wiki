@@ -4,4 +4,4 @@
 * Provee flexibilidad a la hora de utilizar los análisis generados.
 
 # Contras
-* No genera report
+* No genera reportes automáticos, por lo que es necesario construirlos desde cero utilizando los insumos generados por la librería.
