@@ -1,3 +1,3 @@
 * [Kraken](https://github.com/catorrese/entrega_final_pruebas/wiki/Kraken)
 * [RIPuppet](https://github.com/catorrese/entrega_final_pruebas/wiki/RIPuppet)
-* [Resemble](https://github.com/catorres/entrega_final_pruebas/wiki/Resemble)
+* [Resemble](https://github.com/catorrese/entrega_final_pruebas/wiki/Resemble)
